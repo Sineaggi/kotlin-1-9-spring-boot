@@ -5,8 +5,8 @@ plugins {
 
 dependencies {
     // this happens if using platform or not.
-    // implementation(platform("org.springframework.boot:spring-boot-dependencies:3.5.13"))
-    implementation("org.springframework.boot:spring-boot-starter-web:3.5.13")
+    implementation(platform("org.springframework.boot:spring-boot-dependencies:3.5.13"))
+    implementation("org.springframework.boot:spring-boot-starter-web")
     implementation("com.fasterxml.jackson.module:jackson-module-kotlin")
 }
 
